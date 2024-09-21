@@ -24,7 +24,7 @@ A perfermance plugin for edit minecraft join/exit messages with actions and welc
 [[Github]](https://github.com/ItsDApples/JoinOpt/releases/tag/JoinOpt) 
 [[SpigotMC]](https://www.spigotmc.org/resources/joinopt.114129/)
 [[MineBBS]](https://www.minebbs.com/resources/joinopt.8895/)
-[[Docs]](https://itsdapples.github.io/OptTools-Docs/docs/JoinOpt/)
+[[Modrinth]](https://modrinth.com/project/joinopt)
 
 
 
