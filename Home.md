@@ -1,8 +1,12 @@
-## JoinOpt wiki :3
+## Home page
 
 Hello there, welcome to JoinOpt wiki.
 
 Here are some links:
+
+---
+
+
 
 
 
