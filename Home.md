@@ -19,7 +19,7 @@ A perfermance plugin for edit minecraft join/exit messages with actions and welc
 
 ## Bstats
 
-![BStats](https://bstats.org/signatures/bukkit/JoinOpt.svg)
+![BStats](https://bstats.org/signatures/bukkit/JoinOpt.svg width = 60%)
 
 
 ## Links
