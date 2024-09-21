@@ -4,6 +4,9 @@ JoinOpt - A plugin for edit Join/Exit messages
 
 A perfermance plugin for edit minecraft join/exit messages with actions and welcome rewards.
 
+![info](https://github.com/user-attachments/assets/162735b4-8618-4dbd-8751-aaa72e625cae)
+
+
 
 ## What we can do?
 
