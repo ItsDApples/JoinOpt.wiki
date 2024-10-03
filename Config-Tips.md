@@ -12,7 +12,8 @@ Placeholders:
 
 ## Structure
 
-`Event name:
+```yaml
+Event name:
 
   enable(true/false): true
 
@@ -24,7 +25,7 @@ Placeholders:
 
   actions:
 
-    - "[click][suggest] Suggest a message or command"
+    - "[prefix] action"
 
   welcomeRewards(Only first join config have this):
 
@@ -39,6 +40,8 @@ Placeholders:
       - "give {player} diamond 3"
       - "tell {player} You received some rewards"
 
-    message(the message send to player): "&#FFCCCC[Server] &7You received some rewards!"
+    message(the message send to player): "&#FFCCCC[Server] &7You received some  rewards!"
 
-    second(When the newbie join, other player can get rewards in this time limit): 10(s)`
+    second(When the newbie join, other player can get rewards in this time limit): 10(s)
+```
+
