@@ -6,9 +6,9 @@ Use: \n to change line
 
 Placeholders:
 
-- {player} The event player
+  {player} The event player
 
-- All PlaceholderAPI plugin's placeholder
+  All PlaceholderAPI plugin's placeholder
 
 ## Structure
 
