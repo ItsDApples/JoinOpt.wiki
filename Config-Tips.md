@@ -12,7 +12,7 @@ Placeholders:
 
 ## Structure
 
-"Event name:
+`Event name:
 
   enable(true/false): true
 
@@ -41,4 +41,4 @@ Placeholders:
 
     message(the message send to player): "&#FFCCCC[Server] &7You received some rewards!"
 
-    second(When the newbie join, other player can get rewards in this time limit): 10(s)"
+    second(When the newbie join, other player can get rewards in this time limit): 10(s)`
